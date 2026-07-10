@@ -1,0 +1,43 @@
+*{
+  margin: 0;padding: 0;box-sizing: border-box;font-family: Arial,sans-serif
+}
+body{
+  background: #5a544b
+}
+.navbar{
+  display: flex;justify-content: space-between;padding: 20px 8%;background: #222;color: #fff
+}
+.navbar ul{
+  display: flex;gap: 20px;list-style: none
+}
+.navbar a{
+  color: #fff;text-decoration: none;
+}
+.hero{
+  height: 70vh;background: url('https://placekitten.com/1200/700') center/cover;display: flex;align-items: center;padding: 8%;color: #fff}
+.hero-text{
+  background: rgba(0, 0, 0, .55);padding: 30px;border-radius: 10px
+}
+button{
+  padding: 10px 20px;background: #ff9800;color: #fff;border: none;border-radius: 6px;cursor: pointer
+}
+section{
+  padding: 60px 8%;text-align: center
+}
+.cards{
+  display: flex;gap: 20px;justify-content: center;flex-wrap: wrap
+}
+.card{
+background: #fff;width: 300px;border-radius: 10px;box-shadow:0 4px 10px rgba(0, 0, 0, .15);overflow: hidden;}
+.card img{
+  width: 100%
+}
+.card h3, .card p{
+  padding: 10px}
+.gallery{
+  display: grid;grid-template-columns: repeat(auto-fit,minimax(200px,));gap: 15px
+}
+input, textarea{
+  padding: 10px}
+footer{
+  text-align: center;background: #222;color: #fff;padding: 20px}
